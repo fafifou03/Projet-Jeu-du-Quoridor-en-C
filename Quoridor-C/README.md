@@ -1,50 +1,50 @@
-# Quoridor en C
+# Quoridor in C
 
-Projet étudiant réalisé en langage C autour du jeu **Quoridor**.
+A student project that recreates the board game **Quoridor** in C.
 
-Ce dépôt correspond à mon **premier vrai projet en C**, et plus largement à l’un de mes premiers projets en informatique. J’étais débutant au moment de sa réalisation : le code contient donc encore des maladresses, des choix perfectibles et probablement plusieurs erreurs. C’est normal pour un premier projet, et je le garde aussi comme trace de ma progression.
+This was my **first substantial C project** and one of my first programming projects overall. I was still learning, so some design choices could be improved and there are probably bugs. I keep it here as a record of my progress.
 
-## Objectif du projet
+## Project goal
 
-L’objectif était de recréer une version console du jeu Quoridor, avec :
+I set out to build a console version of Quoridor with the following features:
 
-- un menu principal ;
-- la création d’une nouvelle partie ;
-- un plateau affiché dans le terminal ;
-- des joueurs avec un nom, un pion, un score et un nombre de murs restants ;
-- le déplacement des pions ;
-- le placement des murs ;
-- un système simple de sauvegarde et de chargement ;
-- un fichier de scores.
+- A main menu
+- The option to start a new game
+- A game board displayed in the terminal
+- A name, pawn, score, and remaining wall count for each player
+- Pawn movement
+- Wall placement
+- A basic save and load system
+- A score file
 
-## Structure du dépôt
+## Repository structure
 
 ```text
 .
-├── include/          # Fichiers d'en-tête (.h)
-├── src/              # Code source (.c)
-├── CMakeLists.txt    # Compilation avec CMake
-├── Makefile          # Compilation simple avec gcc / make
-├── .gitignore        # Fichiers à ne pas envoyer sur GitHub
+├── include/          # Header files (.h)
+├── src/              # Source files (.c)
+├── CMakeLists.txt    # CMake build configuration
+├── Makefile          # Simple build with gcc / make
+├── .gitignore        # Files excluded from version control
 └── README.md
 ```
 
-## Compilation
+## Build instructions
 
-### Avec Make
+### With Make
 
 ```bash
 make
 ./quoridor
 ```
 
-Pour nettoyer les fichiers générés :
+To remove generated files, run:
 
 ```bash
 make clean
 ```
 
-### Avec CMake
+### With CMake
 
 ```bash
 mkdir build
@@ -54,32 +54,32 @@ cmake --build .
 ./quoridor
 ```
 
-Sous Windows, l’exécutable peut s’appeler `quoridor.exe` selon le compilateur utilisé.
+On Windows, the executable may be called `quoridor.exe`, depending on the compiler.
 
-## Fonctionnement général
+## How to play
 
-Au lancement, le programme affiche un menu permettant de :
+The startup menu lets you:
 
-1. lancer une nouvelle partie ;
-2. charger une partie sauvegardée ;
-3. supprimer les sauvegardes ;
-4. quitter le programme.
+1. Start a new game.
+2. Load a saved game.
+3. Delete saved games.
+4. Quit.
 
-Le jeu se joue ensuite au clavier dans le terminal. Les déplacements utilisent les touches :
+Play in the terminal using the keyboard. The movement keys are:
 
 ```text
-z : haut
-s : bas
-q : gauche
-d : droite
+z: up
+s: down
+q: left
+d: right
 ```
 
-## Remarques importantes
+## Project notes
 
-Le projet a été nettoyé pour GitHub : les anciennes versions, les dossiers de compilation, les exécutables, les fichiers temporaires et les sauvegardes générées ont été retirés.
+I removed old versions, build directories, executables, temporary files, and generated saves before publishing the project on GitHub.
 
-Le code compile correctement avec `gcc -std=c11 -Wall -Wextra`, mais il reste un projet d’apprentissage. Certaines règles complètes du Quoridor officiel ne sont pas forcément parfaitement implémentées.
+The code compiles with `gcc -std=c11 -Wall -Wextra`. This was a learning project, and the implementation may differ from the official Quoridor rules in places.
 
-## Auteur
+## Author
 
-Projet réalisé dans un cadre étudiant.
+I built this project as part of my studies.
